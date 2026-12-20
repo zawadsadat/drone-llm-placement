@@ -1,0 +1,4 @@
+# Scenario "normal": the reference scenario (base station 421 m from the base cell).
+extends: ../default.yaml
+scenario: normal
+

@@ -1,0 +1,29 @@
+# Onboard detector calibration: largest box confidence -> P(defect).
+# Fitted on the validation split only (200 images, 164 positive) by scripts/calibrate_onboard.py.
+# Platt scaling p = sigmoid(a*score + b) with Platt's smoothed targets, then prior-shifted from the
+# validation class prior pi_fit to the simulator's defect rate pi_target (configs/default.yaml env.defect_rate):
+#   p_shift = p*w_pos / (p*w_pos + (1-p)*w_neg),
+#   w_pos = pi_target/pi_fit, w_neg = (1-pi_target)/(1-pi_fit)
+fit_split: val
+n_images: 200
+n_positive: 164
+model: models/onboard.pt
+imgsz: 640
+score: max box confidence at conf>=0.001 (0 if no box)
+method: Platt scaling (log-loss, smoothed targets) + prior shift
+brier_on_val_unshifted: 0.039599142995700054
+platt:
+  a: 16.10082898609725
+  b: -1.9115142388541015
+  pi_fit: 0.82
+  pi_target: 0.15
+  shift: p*w_pos/(p*w_pos+(1-p)*w_neg); w_pos=pi_target/pi_fit; w_neg=(1-pi_target)/(1-pi_fit)
+examples:
+  score_0.00: 0.0057
+  score_0.05: 0.0126
+  score_0.10: 0.0279
+  score_0.20: 0.1254
+  score_0.30: 0.4177
+  score_0.50: 0.9472
+  score_0.70: 0.9978
+  score_0.90: 0.9999

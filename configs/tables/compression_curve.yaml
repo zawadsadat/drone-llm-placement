@@ -1,0 +1,405 @@
+# Measured compression sweep on the test split. Written by scripts/fit_tables.py; do not edit by hand.
+description: Backend detector (YOLOv8m, imgsz 1280) image-level performance on BFD-UAV2K
+  test images downscaled (Pillow LANCZOS to long_side px, never upscaled) and JPEG
+  re-encoded at quality. Level L4000_q100 is the original file. accuracy_factor a(k)
+  = recall(level) / recall(original).
+split: test
+n_images: 200
+n_positive: 103
+n_negative: 97
+score: max box confidence at conf>=0.001
+threshold_backend: 0.333740234375
+reencode: PIL resize(LANCZOS) if long_side < max(w,h); save(JPEG, quality, subsampling=original)
+original:
+  long_side: 4000
+  quality: 100
+long_sides:
+- 4000
+- 2560
+- 1920
+- 1280
+- 960
+- 640
+qualities:
+- 100
+- 95
+- 75
+- 50
+- 25
+levels:
+  L4000_q100:
+    long_side: 4000
+    quality: 100
+    recall: 0.8446601941747572
+    precision: 0.9456521739130435
+    false_positive_rate: 0.05154639175257732
+    tp: 87
+    fp: 5
+    fn: 16
+    tn: 92
+    mean_size_mb: 3.5134407450000005
+    median_size_mb: 3.6032979999999997
+    mean_size_ratio: 1.0
+    accuracy_factor: 1.0
+    mean_backend_score_positives: 0.579257557693037
+    recall_by_class:
+      hollow:
+        n_images: 18
+        recall: 0.9444444444444444
+      spalling:
+        n_images: 48
+        recall: 0.9791666666666666
+      crack:
+        n_images: 91
+        recall: 0.8351648351648352
+  L4000_q95:
+    long_side: 4000
+    quality: 95
+    recall: 0.8446601941747572
+    precision: 0.9666666666666667
+    false_positive_rate: 0.030927835051546393
+    tp: 87
+    fp: 3
+    fn: 16
+    tn: 94
+    mean_size_mb: 2.843453005
+    median_size_mb: 2.754168
+    mean_size_ratio: 0.8367296951813152
+    accuracy_factor: 1.0
+    mean_backend_score_positives: 0.5779064141430901
+    recall_by_class:
+      hollow:
+        n_images: 18
+        recall: 0.9444444444444444
+      spalling:
+        n_images: 48
+        recall: 0.9791666666666666
+      crack:
+        n_images: 91
+        recall: 0.8351648351648352
+  L4000_q75:
+    long_side: 4000
+    quality: 75
+    recall: 0.8446601941747572
+    precision: 0.9560439560439561
+    false_positive_rate: 0.041237113402061855
+    tp: 87
+    fp: 4
+    fn: 16
+    tn: 93
+    mean_size_mb: 1.126601325
+    median_size_mb: 1.1652185
+    mean_size_ratio: 0.3342487444976311
+    accuracy_factor: 1.0
+    mean_backend_score_positives: 0.5798680573991202
+    recall_by_class:
+      hollow:
+        n_images: 18
+        recall: 0.9444444444444444
+      spalling:
+        n_images: 48
+        recall: 0.9791666666666666
+      crack:
+        n_images: 91
+        recall: 0.8351648351648352
+  L4000_q50:
+    long_side: 4000
+    quality: 50
+    recall: 0.8349514563106796
+    precision: 0.9662921348314607
+    false_positive_rate: 0.030927835051546393
+    tp: 86
+    fp: 3
+    fn: 17
+    tn: 94
+    mean_size_mb: 0.75818959
+    median_size_mb: 0.7980555
+    mean_size_ratio: 0.22585159584353184
+    accuracy_factor: 0.9885057471264368
+    mean_backend_score_positives: 0.5703804238328656
+    recall_by_class:
+      hollow:
+        n_images: 18
+        recall: 0.9444444444444444
+      spalling:
+        n_images: 48
+        recall: 0.9375
+      crack:
+        n_images: 91
+        recall: 0.8461538461538461
+  L4000_q25:
+    long_side: 4000
+    quality: 25
+    recall: 0.7766990291262136
+    precision: 0.9411764705882353
+    false_positive_rate: 0.05154639175257732
+    tp: 80
+    fp: 5
+    fn: 23
+    tn: 92
+    mean_size_mb: 0.48977585000000007
+    median_size_mb: 0.513096
+    mean_size_ratio: 0.14605670912833923
+    accuracy_factor: 0.9195402298850575
+    mean_backend_score_positives: 0.5595104624924151
+    recall_by_class:
+      hollow:
+        n_images: 18
+        recall: 0.9444444444444444
+      spalling:
+        n_images: 48
+        recall: 0.9166666666666666
+      crack:
+        n_images: 91
+        recall: 0.7802197802197802
+  L2560_q75:
+    long_side: 2560
+    quality: 75
+    recall: 0.8349514563106796
+    precision: 0.9662921348314607
+    false_positive_rate: 0.030927835051546393
+    tp: 86
+    fp: 3
+    fn: 17
+    tn: 94
+    mean_size_mb: 0.536402885
+    median_size_mb: 0.5632675
+    mean_size_ratio: 0.1600555695525817
+    accuracy_factor: 0.9885057471264368
+    mean_backend_score_positives: 0.5744214474576191
+    recall_by_class:
+      hollow:
+        n_images: 18
+        recall: 0.9444444444444444
+      spalling:
+        n_images: 48
+        recall: 0.9791666666666666
+      crack:
+        n_images: 91
+        recall: 0.8241758241758241
+  L2560_q50:
+    long_side: 2560
+    quality: 50
+    recall: 0.8252427184466019
+    precision: 0.9444444444444444
+    false_positive_rate: 0.05154639175257732
+    tp: 85
+    fp: 5
+    fn: 18
+    tn: 92
+    mean_size_mb: 0.35479890499999994
+    median_size_mb: 0.37420699999999996
+    mean_size_ratio: 0.10605039570402823
+    accuracy_factor: 0.9770114942528736
+    mean_backend_score_positives: 0.5718048243846708
+    recall_by_class:
+      hollow:
+        n_images: 18
+        recall: 0.9444444444444444
+      spalling:
+        n_images: 48
+        recall: 0.9583333333333334
+      crack:
+        n_images: 91
+        recall: 0.8241758241758241
+  L1920_q75:
+    long_side: 1920
+    quality: 75
+    recall: 0.8155339805825242
+    precision: 0.9655172413793104
+    false_positive_rate: 0.030927835051546393
+    tp: 84
+    fp: 3
+    fn: 19
+    tn: 94
+    mean_size_mb: 0.31568085500000004
+    median_size_mb: 0.32787350000000004
+    mean_size_ratio: 0.09428211215380428
+    accuracy_factor: 0.9655172413793104
+    mean_backend_score_positives: 0.5645183822483693
+    recall_by_class:
+      hollow:
+        n_images: 18
+        recall: 0.9444444444444444
+      spalling:
+        n_images: 48
+        recall: 0.9375
+      crack:
+        n_images: 91
+        recall: 0.8241758241758241
+  L1920_q50:
+    long_side: 1920
+    quality: 50
+    recall: 0.8155339805825242
+    precision: 0.9545454545454546
+    false_positive_rate: 0.041237113402061855
+    tp: 84
+    fp: 4
+    fn: 19
+    tn: 93
+    mean_size_mb: 0.20553065500000003
+    median_size_mb: 0.2131875
+    mean_size_ratio: 0.06145034989894553
+    accuracy_factor: 0.9655172413793104
+    mean_backend_score_positives: 0.5614344032065383
+    recall_by_class:
+      hollow:
+        n_images: 18
+        recall: 1.0
+      spalling:
+        n_images: 48
+        recall: 0.9375
+      crack:
+        n_images: 91
+        recall: 0.8241758241758241
+  L1280_q75:
+    long_side: 1280
+    quality: 75
+    recall: 0.7864077669902912
+    precision: 0.9642857142857143
+    false_positive_rate: 0.030927835051546393
+    tp: 81
+    fp: 3
+    fn: 22
+    tn: 94
+    mean_size_mb: 0.13897848499999998
+    median_size_mb: 0.13899050000000002
+    mean_size_ratio: 0.041460849883867085
+    accuracy_factor: 0.9310344827586207
+    mean_backend_score_positives: 0.543970200621966
+    recall_by_class:
+      hollow:
+        n_images: 18
+        recall: 0.9444444444444444
+      spalling:
+        n_images: 48
+        recall: 0.9166666666666666
+      crack:
+        n_images: 91
+        recall: 0.7912087912087912
+  L1280_q50:
+    long_side: 1280
+    quality: 50
+    recall: 0.7572815533980582
+    precision: 1.0
+    false_positive_rate: 0.0
+    tp: 78
+    fp: 0
+    fn: 25
+    tn: 97
+    mean_size_mb: 0.08743495
+    median_size_mb: 0.0885915
+    mean_size_ratio: 0.02606268306084652
+    accuracy_factor: 0.896551724137931
+    mean_backend_score_positives: 0.5159458234472182
+    recall_by_class:
+      hollow:
+        n_images: 18
+        recall: 0.9444444444444444
+      spalling:
+        n_images: 48
+        recall: 0.8958333333333334
+      crack:
+        n_images: 91
+        recall: 0.7692307692307693
+  L960_q75:
+    long_side: 960
+    quality: 75
+    recall: 0.7378640776699029
+    precision: 0.987012987012987
+    false_positive_rate: 0.010309278350515464
+    tp: 76
+    fp: 1
+    fn: 27
+    tn: 96
+    mean_size_mb: 0.074241615
+    median_size_mb: 0.07563249999999999
+    mean_size_ratio: 0.022070969199225177
+    accuracy_factor: 0.8735632183908046
+    mean_backend_score_positives: 0.4887155421729227
+    recall_by_class:
+      hollow:
+        n_images: 18
+        recall: 0.9444444444444444
+      spalling:
+        n_images: 48
+        recall: 0.9166666666666666
+      crack:
+        n_images: 91
+        recall: 0.7362637362637363
+  L960_q50:
+    long_side: 960
+    quality: 50
+    recall: 0.6407766990291263
+    precision: 0.9705882352941176
+    false_positive_rate: 0.020618556701030927
+    tp: 66
+    fp: 2
+    fn: 37
+    tn: 95
+    mean_size_mb: 0.04572770500000001
+    median_size_mb: 0.046567
+    mean_size_ratio: 0.013562587408078608
+    accuracy_factor: 0.7586206896551725
+    mean_backend_score_positives: 0.4364463935777979
+    recall_by_class:
+      hollow:
+        n_images: 18
+        recall: 0.8888888888888888
+      spalling:
+        n_images: 48
+        recall: 0.7708333333333334
+      crack:
+        n_images: 91
+        recall: 0.6593406593406593
+  L640_q75:
+    long_side: 640
+    quality: 75
+    recall: 0.6019417475728155
+    precision: 1.0
+    false_positive_rate: 0.0
+    tp: 62
+    fp: 0
+    fn: 41
+    tn: 97
+    mean_size_mb: 0.029649384999999997
+    median_size_mb: 0.030369
+    mean_size_ratio: 0.008756209251505498
+    accuracy_factor: 0.7126436781609196
+    mean_backend_score_positives: 0.39446876118484053
+    recall_by_class:
+      hollow:
+        n_images: 18
+        recall: 0.8888888888888888
+      spalling:
+        n_images: 48
+        recall: 0.7291666666666666
+      crack:
+        n_images: 91
+        recall: 0.6043956043956044
+  L640_q50:
+    long_side: 640
+    quality: 50
+    recall: 0.4174757281553398
+    precision: 0.9772727272727273
+    false_positive_rate: 0.010309278350515464
+    tp: 43
+    fp: 1
+    fn: 60
+    tn: 96
+    mean_size_mb: 0.01813517
+    median_size_mb: 0.018372
+    mean_size_ratio: 0.005330108859428704
+    accuracy_factor: 0.4942528735632184
+    mean_backend_score_positives: 0.3085822873902552
+    recall_by_class:
+      hollow:
+        n_images: 18
+        recall: 0.7777777777777778
+      spalling:
+        n_images: 48
+        recall: 0.5416666666666666
+      crack:
+        n_images: 91
+        recall: 0.42857142857142855
+threshold_source: configs/tables/backend_threshold.yaml

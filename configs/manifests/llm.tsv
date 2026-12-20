@@ -1,0 +1,154 @@
+handling	good	adviser	g2b_blocking	{"adviser.decider": "llm", "adviser.mode": "blocking", "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.648, "controller": 0.6756}}
+control	good	adviser	g2b_blocking_ctrl	{"adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.mode": "blocking"}
+handling	good	adviser	g2b_blocking_gated	{"adviser.decider": "llm", "adviser.mode": "blocking", "adviser.gate_p": 0.1, "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.648, "controller": 0.6756}}
+control	good	adviser	g2b_blocking_gated_ctrl	{"adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.gate_p": 0.1, "adviser.mode": "blocking"}
+handling	good	adviser	g2b_nonblocking	{"adviser.decider": "llm", "adviser.mode": "non_blocking", "sim.stored_ops": true, "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.648, "controller": 0.6756}}
+control	good	adviser	g2b_nonblocking_ctrl_energy	{"adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.mode": "energy_only"}
+control	good	adviser	g2b_nonblocking_ctrl_delay	{"adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.mode": "non_blocking", "sim.stored_ops": true}
+handling	good	adviser	g2b_nonblocking_gated	{"adviser.decider": "llm", "adviser.mode": "non_blocking", "adviser.gate_p": 0.1, "sim.stored_ops": true, "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.648, "controller": 0.6756}}
+control	good	adviser	g2b_nonblocking_gated_ctrl_energy	{"adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.gate_p": 0.1, "adviser.mode": "energy_only"}
+control	good	adviser	g2b_nonblocking_gated_ctrl_delay	{"adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.gate_p": 0.1, "adviser.mode": "non_blocking", "sim.stored_ops": true}
+handling	good	adviser	l3b_blocking	{"adviser.decider": "llm", "adviser.mode": "blocking", "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.7409, "controller": 0.6329}}
+control	good	adviser	l3b_blocking_ctrl	{"adviser.decider": "planner", "adviser.latency_s": 0.7409, "adviser.mode": "blocking"}
+handling	good	adviser	l3b_nonblocking	{"adviser.decider": "llm", "adviser.mode": "non_blocking", "sim.stored_ops": true, "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.7409, "controller": 0.6329}}
+control	good	adviser	l3b_nonblocking_ctrl_energy	{"adviser.decider": "planner", "adviser.latency_s": 0.7409, "adviser.mode": "energy_only"}
+control	good	adviser	l3b_nonblocking_ctrl_delay	{"adviser.decider": "planner", "adviser.latency_s": 0.7409, "adviser.mode": "non_blocking", "sim.stored_ops": true}
+handling	good	adviser	g8b_blocking	{"adviser.decider": "llm", "adviser.mode": "blocking", "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 1.5183, "controller": 1.2944}}
+control	good	adviser	g8b_blocking_ctrl	{"adviser.decider": "planner", "adviser.latency_s": 1.5183, "adviser.mode": "blocking"}
+handling	good	adviser	g8b_nonblocking	{"adviser.decider": "llm", "adviser.mode": "non_blocking", "sim.stored_ops": true, "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 1.5183, "controller": 1.2944}}
+control	good	adviser	g8b_nonblocking_ctrl_energy	{"adviser.decider": "planner", "adviser.latency_s": 1.5183, "adviser.mode": "energy_only"}
+control	good	adviser	g8b_nonblocking_ctrl_delay	{"adviser.decider": "planner", "adviser.latency_s": 1.5183, "adviser.mode": "non_blocking", "sim.stored_ops": true}
+controller	good	llm_controller	g2b_free	{"llm_controller.charge": "free"}
+knee	good	adviser	g2b_knee_rule	{"adviser.decider": "knee_rule", "adviser.mode": "blocking", "adviser.gate_p": 0.1}
+handling	normal	adviser	g2b_blocking	{"adviser.decider": "llm", "adviser.mode": "blocking", "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.648, "controller": 0.6756}}
+control	normal	adviser	g2b_blocking_ctrl	{"adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.mode": "blocking"}
+handling	normal	adviser	g2b_blocking_gated	{"adviser.decider": "llm", "adviser.mode": "blocking", "adviser.gate_p": 0.1, "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.648, "controller": 0.6756}}
+control	normal	adviser	g2b_blocking_gated_ctrl	{"adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.gate_p": 0.1, "adviser.mode": "blocking"}
+handling	normal	adviser	g2b_nonblocking	{"adviser.decider": "llm", "adviser.mode": "non_blocking", "sim.stored_ops": true, "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.648, "controller": 0.6756}}
+control	normal	adviser	g2b_nonblocking_ctrl_energy	{"adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.mode": "energy_only"}
+control	normal	adviser	g2b_nonblocking_ctrl_delay	{"adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.mode": "non_blocking", "sim.stored_ops": true}
+handling	normal	adviser	g2b_nonblocking_gated	{"adviser.decider": "llm", "adviser.mode": "non_blocking", "adviser.gate_p": 0.1, "sim.stored_ops": true, "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.648, "controller": 0.6756}}
+control	normal	adviser	g2b_nonblocking_gated_ctrl_energy	{"adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.gate_p": 0.1, "adviser.mode": "energy_only"}
+control	normal	adviser	g2b_nonblocking_gated_ctrl_delay	{"adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.gate_p": 0.1, "adviser.mode": "non_blocking", "sim.stored_ops": true}
+handling	normal	adviser	l3b_blocking	{"adviser.decider": "llm", "adviser.mode": "blocking", "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.7409, "controller": 0.6329}}
+control	normal	adviser	l3b_blocking_ctrl	{"adviser.decider": "planner", "adviser.latency_s": 0.7409, "adviser.mode": "blocking"}
+handling	normal	adviser	l3b_nonblocking	{"adviser.decider": "llm", "adviser.mode": "non_blocking", "sim.stored_ops": true, "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.7409, "controller": 0.6329}}
+control	normal	adviser	l3b_nonblocking_ctrl_energy	{"adviser.decider": "planner", "adviser.latency_s": 0.7409, "adviser.mode": "energy_only"}
+control	normal	adviser	l3b_nonblocking_ctrl_delay	{"adviser.decider": "planner", "adviser.latency_s": 0.7409, "adviser.mode": "non_blocking", "sim.stored_ops": true}
+handling	normal	adviser	g8b_blocking	{"adviser.decider": "llm", "adviser.mode": "blocking", "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 1.5183, "controller": 1.2944}}
+control	normal	adviser	g8b_blocking_ctrl	{"adviser.decider": "planner", "adviser.latency_s": 1.5183, "adviser.mode": "blocking"}
+handling	normal	adviser	g8b_nonblocking	{"adviser.decider": "llm", "adviser.mode": "non_blocking", "sim.stored_ops": true, "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 1.5183, "controller": 1.2944}}
+control	normal	adviser	g8b_nonblocking_ctrl_energy	{"adviser.decider": "planner", "adviser.latency_s": 1.5183, "adviser.mode": "energy_only"}
+control	normal	adviser	g8b_nonblocking_ctrl_delay	{"adviser.decider": "planner", "adviser.latency_s": 1.5183, "adviser.mode": "non_blocking", "sim.stored_ops": true}
+controller	normal	llm_controller	g2b_free	{"llm_controller.charge": "free"}
+knee	normal	adviser	g2b_knee_rule	{"adviser.decider": "knee_rule", "adviser.mode": "blocking", "adviser.gate_p": 0.1}
+handling	poor	adviser	g2b_blocking	{"adviser.decider": "llm", "adviser.mode": "blocking", "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.648, "controller": 0.6756}}
+control	poor	adviser	g2b_blocking_ctrl	{"adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.mode": "blocking"}
+handling	poor	adviser	g2b_blocking_gated	{"adviser.decider": "llm", "adviser.mode": "blocking", "adviser.gate_p": 0.1, "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.648, "controller": 0.6756}}
+control	poor	adviser	g2b_blocking_gated_ctrl	{"adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.gate_p": 0.1, "adviser.mode": "blocking"}
+handling	poor	adviser	g2b_nonblocking	{"adviser.decider": "llm", "adviser.mode": "non_blocking", "sim.stored_ops": true, "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.648, "controller": 0.6756}}
+control	poor	adviser	g2b_nonblocking_ctrl_energy	{"adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.mode": "energy_only"}
+control	poor	adviser	g2b_nonblocking_ctrl_delay	{"adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.mode": "non_blocking", "sim.stored_ops": true}
+handling	poor	adviser	g2b_nonblocking_gated	{"adviser.decider": "llm", "adviser.mode": "non_blocking", "adviser.gate_p": 0.1, "sim.stored_ops": true, "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.648, "controller": 0.6756}}
+control	poor	adviser	g2b_nonblocking_gated_ctrl_energy	{"adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.gate_p": 0.1, "adviser.mode": "energy_only"}
+control	poor	adviser	g2b_nonblocking_gated_ctrl_delay	{"adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.gate_p": 0.1, "adviser.mode": "non_blocking", "sim.stored_ops": true}
+handling	poor	adviser	l3b_blocking	{"adviser.decider": "llm", "adviser.mode": "blocking", "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.7409, "controller": 0.6329}}
+control	poor	adviser	l3b_blocking_ctrl	{"adviser.decider": "planner", "adviser.latency_s": 0.7409, "adviser.mode": "blocking"}
+handling	poor	adviser	l3b_nonblocking	{"adviser.decider": "llm", "adviser.mode": "non_blocking", "sim.stored_ops": true, "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.7409, "controller": 0.6329}}
+control	poor	adviser	l3b_nonblocking_ctrl_energy	{"adviser.decider": "planner", "adviser.latency_s": 0.7409, "adviser.mode": "energy_only"}
+control	poor	adviser	l3b_nonblocking_ctrl_delay	{"adviser.decider": "planner", "adviser.latency_s": 0.7409, "adviser.mode": "non_blocking", "sim.stored_ops": true}
+handling	poor	adviser	g8b_blocking	{"adviser.decider": "llm", "adviser.mode": "blocking", "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 1.5183, "controller": 1.2944}}
+control	poor	adviser	g8b_blocking_ctrl	{"adviser.decider": "planner", "adviser.latency_s": 1.5183, "adviser.mode": "blocking"}
+handling	poor	adviser	g8b_nonblocking	{"adviser.decider": "llm", "adviser.mode": "non_blocking", "sim.stored_ops": true, "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 1.5183, "controller": 1.2944}}
+control	poor	adviser	g8b_nonblocking_ctrl_energy	{"adviser.decider": "planner", "adviser.latency_s": 1.5183, "adviser.mode": "energy_only"}
+control	poor	adviser	g8b_nonblocking_ctrl_delay	{"adviser.decider": "planner", "adviser.latency_s": 1.5183, "adviser.mode": "non_blocking", "sim.stored_ops": true}
+controller	poor	llm_controller	g2b_free	{"llm_controller.charge": "free"}
+knee	poor	adviser	g2b_knee_rule	{"adviser.decider": "knee_rule", "adviser.mode": "blocking", "adviser.gate_p": 0.1}
+handling	low_battery	adviser	g2b_blocking	{"adviser.decider": "llm", "adviser.mode": "blocking", "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.648, "controller": 0.6756}}
+control	low_battery	adviser	g2b_blocking_ctrl	{"adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.mode": "blocking"}
+handling	low_battery	adviser	g2b_blocking_gated	{"adviser.decider": "llm", "adviser.mode": "blocking", "adviser.gate_p": 0.1, "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.648, "controller": 0.6756}}
+control	low_battery	adviser	g2b_blocking_gated_ctrl	{"adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.gate_p": 0.1, "adviser.mode": "blocking"}
+handling	low_battery	adviser	g2b_nonblocking	{"adviser.decider": "llm", "adviser.mode": "non_blocking", "sim.stored_ops": true, "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.648, "controller": 0.6756}}
+control	low_battery	adviser	g2b_nonblocking_ctrl_energy	{"adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.mode": "energy_only"}
+control	low_battery	adviser	g2b_nonblocking_ctrl_delay	{"adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.mode": "non_blocking", "sim.stored_ops": true}
+handling	low_battery	adviser	g2b_nonblocking_gated	{"adviser.decider": "llm", "adviser.mode": "non_blocking", "adviser.gate_p": 0.1, "sim.stored_ops": true, "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.648, "controller": 0.6756}}
+control	low_battery	adviser	g2b_nonblocking_gated_ctrl_energy	{"adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.gate_p": 0.1, "adviser.mode": "energy_only"}
+control	low_battery	adviser	g2b_nonblocking_gated_ctrl_delay	{"adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.gate_p": 0.1, "adviser.mode": "non_blocking", "sim.stored_ops": true}
+handling	low_battery	adviser	l3b_blocking	{"adviser.decider": "llm", "adviser.mode": "blocking", "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.7409, "controller": 0.6329}}
+control	low_battery	adviser	l3b_blocking_ctrl	{"adviser.decider": "planner", "adviser.latency_s": 0.7409, "adviser.mode": "blocking"}
+handling	low_battery	adviser	l3b_nonblocking	{"adviser.decider": "llm", "adviser.mode": "non_blocking", "sim.stored_ops": true, "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.7409, "controller": 0.6329}}
+control	low_battery	adviser	l3b_nonblocking_ctrl_energy	{"adviser.decider": "planner", "adviser.latency_s": 0.7409, "adviser.mode": "energy_only"}
+control	low_battery	adviser	l3b_nonblocking_ctrl_delay	{"adviser.decider": "planner", "adviser.latency_s": 0.7409, "adviser.mode": "non_blocking", "sim.stored_ops": true}
+handling	low_battery	adviser	g8b_blocking	{"adviser.decider": "llm", "adviser.mode": "blocking", "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 1.5183, "controller": 1.2944}}
+control	low_battery	adviser	g8b_blocking_ctrl	{"adviser.decider": "planner", "adviser.latency_s": 1.5183, "adviser.mode": "blocking"}
+handling	low_battery	adviser	g8b_nonblocking	{"adviser.decider": "llm", "adviser.mode": "non_blocking", "sim.stored_ops": true, "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 1.5183, "controller": 1.2944}}
+control	low_battery	adviser	g8b_nonblocking_ctrl_energy	{"adviser.decider": "planner", "adviser.latency_s": 1.5183, "adviser.mode": "energy_only"}
+control	low_battery	adviser	g8b_nonblocking_ctrl_delay	{"adviser.decider": "planner", "adviser.latency_s": 1.5183, "adviser.mode": "non_blocking", "sim.stored_ops": true}
+controller	low_battery	llm_controller	g2b_free	{"llm_controller.charge": "free"}
+knee	low_battery	adviser	g2b_knee_rule	{"adviser.decider": "knee_rule", "adviser.mode": "blocking", "adviser.gate_p": 0.1}
+controller	normal	llm_controller	g2b_charged	{"llm_controller.charge": "charged", "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.648, "controller": 0.6756}}
+controller	normal	llm_controller	g8b_free	{"llm_controller.charge": "free"}
+latency	normal	adviser	blocking_L0	{"adviser.decider": "planner", "adviser.mode": "blocking", "adviser.latency_s": 0.0}
+latency	normal	adviser	blocking_L0.1	{"adviser.decider": "planner", "adviser.mode": "blocking", "adviser.latency_s": 0.1}
+latency	normal	adviser	blocking_L0.25	{"adviser.decider": "planner", "adviser.mode": "blocking", "adviser.latency_s": 0.25}
+latency	normal	adviser	blocking_L0.5	{"adviser.decider": "planner", "adviser.mode": "blocking", "adviser.latency_s": 0.5}
+latency	normal	adviser	blocking_L1	{"adviser.decider": "planner", "adviser.mode": "blocking", "adviser.latency_s": 1.0}
+latency	normal	adviser	blocking_L2	{"adviser.decider": "planner", "adviser.mode": "blocking", "adviser.latency_s": 2.0}
+latency	normal	adviser	blocking_L5	{"adviser.decider": "planner", "adviser.mode": "blocking", "adviser.latency_s": 5.0}
+latency	normal	adviser	blocking_L10	{"adviser.decider": "planner", "adviser.mode": "blocking", "adviser.latency_s": 10.0}
+latency	normal	adviser	blocking_L20	{"adviser.decider": "planner", "adviser.mode": "blocking", "adviser.latency_s": 20.0}
+latency	normal	adviser	nonblocking_L0	{"adviser.decider": "planner", "adviser.mode": "non_blocking", "adviser.latency_s": 0.0, "sim.stored_ops": true}
+latency	normal	adviser	nonblocking_L0.1	{"adviser.decider": "planner", "adviser.mode": "non_blocking", "adviser.latency_s": 0.1, "sim.stored_ops": true}
+latency	normal	adviser	nonblocking_L0.25	{"adviser.decider": "planner", "adviser.mode": "non_blocking", "adviser.latency_s": 0.25, "sim.stored_ops": true}
+latency	normal	adviser	nonblocking_L0.5	{"adviser.decider": "planner", "adviser.mode": "non_blocking", "adviser.latency_s": 0.5, "sim.stored_ops": true}
+latency	normal	adviser	nonblocking_L1	{"adviser.decider": "planner", "adviser.mode": "non_blocking", "adviser.latency_s": 1.0, "sim.stored_ops": true}
+latency	normal	adviser	nonblocking_L2	{"adviser.decider": "planner", "adviser.mode": "non_blocking", "adviser.latency_s": 2.0, "sim.stored_ops": true}
+latency	normal	adviser	nonblocking_L5	{"adviser.decider": "planner", "adviser.mode": "non_blocking", "adviser.latency_s": 5.0, "sim.stored_ops": true}
+latency	normal	adviser	nonblocking_L10	{"adviser.decider": "planner", "adviser.mode": "non_blocking", "adviser.latency_s": 10.0, "sim.stored_ops": true}
+latency	normal	adviser	nonblocking_L20	{"adviser.decider": "planner", "adviser.mode": "non_blocking", "adviser.latency_s": 20.0, "sim.stored_ops": true}
+controller	poor	llm_controller	g2b_charged	{"llm_controller.charge": "charged", "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.648, "controller": 0.6756}}
+controller	poor	llm_controller	g8b_free	{"llm_controller.charge": "free"}
+latency	poor	adviser	blocking_L0	{"adviser.decider": "planner", "adviser.mode": "blocking", "adviser.latency_s": 0.0}
+latency	poor	adviser	blocking_L0.1	{"adviser.decider": "planner", "adviser.mode": "blocking", "adviser.latency_s": 0.1}
+latency	poor	adviser	blocking_L0.25	{"adviser.decider": "planner", "adviser.mode": "blocking", "adviser.latency_s": 0.25}
+latency	poor	adviser	blocking_L0.5	{"adviser.decider": "planner", "adviser.mode": "blocking", "adviser.latency_s": 0.5}
+latency	poor	adviser	blocking_L1	{"adviser.decider": "planner", "adviser.mode": "blocking", "adviser.latency_s": 1.0}
+latency	poor	adviser	blocking_L2	{"adviser.decider": "planner", "adviser.mode": "blocking", "adviser.latency_s": 2.0}
+latency	poor	adviser	blocking_L5	{"adviser.decider": "planner", "adviser.mode": "blocking", "adviser.latency_s": 5.0}
+latency	poor	adviser	blocking_L10	{"adviser.decider": "planner", "adviser.mode": "blocking", "adviser.latency_s": 10.0}
+latency	poor	adviser	blocking_L20	{"adviser.decider": "planner", "adviser.mode": "blocking", "adviser.latency_s": 20.0}
+latency	poor	adviser	nonblocking_L0	{"adviser.decider": "planner", "adviser.mode": "non_blocking", "adviser.latency_s": 0.0, "sim.stored_ops": true}
+latency	poor	adviser	nonblocking_L0.1	{"adviser.decider": "planner", "adviser.mode": "non_blocking", "adviser.latency_s": 0.1, "sim.stored_ops": true}
+latency	poor	adviser	nonblocking_L0.25	{"adviser.decider": "planner", "adviser.mode": "non_blocking", "adviser.latency_s": 0.25, "sim.stored_ops": true}
+latency	poor	adviser	nonblocking_L0.5	{"adviser.decider": "planner", "adviser.mode": "non_blocking", "adviser.latency_s": 0.5, "sim.stored_ops": true}
+latency	poor	adviser	nonblocking_L1	{"adviser.decider": "planner", "adviser.mode": "non_blocking", "adviser.latency_s": 1.0, "sim.stored_ops": true}
+latency	poor	adviser	nonblocking_L2	{"adviser.decider": "planner", "adviser.mode": "non_blocking", "adviser.latency_s": 2.0, "sim.stored_ops": true}
+latency	poor	adviser	nonblocking_L5	{"adviser.decider": "planner", "adviser.mode": "non_blocking", "adviser.latency_s": 5.0, "sim.stored_ops": true}
+latency	poor	adviser	nonblocking_L10	{"adviser.decider": "planner", "adviser.mode": "non_blocking", "adviser.latency_s": 10.0, "sim.stored_ops": true}
+latency	poor	adviser	nonblocking_L20	{"adviser.decider": "planner", "adviser.mode": "non_blocking", "adviser.latency_s": 20.0, "sim.stored_ops": true}
+repeat	good	adviser	g2b_nonblocking_gated	{"adviser.decider": "llm", "adviser.mode": "non_blocking", "adviser.gate_p": 0.1, "sim.stored_ops": true, "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.648, "controller": 0.6756}}
+repeat	normal	adviser	g2b_nonblocking_gated	{"adviser.decider": "llm", "adviser.mode": "non_blocking", "adviser.gate_p": 0.1, "sim.stored_ops": true, "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.648, "controller": 0.6756}}
+k11	good	receding_horizon	planner	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+k11	good	adviser	g2b_blocking	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0, "adviser.decider": "llm", "adviser.mode": "blocking", "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.648, "controller": 0.6756}}
+k11	good	adviser	g2b_blocking_ctrl	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0, "adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.mode": "blocking"}
+k11	normal	receding_horizon	planner	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+k11	normal	adviser	g2b_blocking	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0, "adviser.decider": "llm", "adviser.mode": "blocking", "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.648, "controller": 0.6756}}
+k11	normal	adviser	g2b_blocking_ctrl	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0, "adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.mode": "blocking"}
+k11	poor	receding_horizon	planner	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+k11	poor	adviser	g2b_blocking	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0, "adviser.decider": "llm", "adviser.mode": "blocking", "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.648, "controller": 0.6756}}
+k11	poor	adviser	g2b_blocking_ctrl	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0, "adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.mode": "blocking"}
+k11	low_battery	receding_horizon	planner	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+k11	low_battery	adviser	g2b_blocking	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0, "adviser.decider": "llm", "adviser.mode": "blocking", "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.648, "controller": 0.6756}}
+k11	low_battery	adviser	g2b_blocking_ctrl	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0, "adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.mode": "blocking"}
+without_B14	good	receding_horizon	planner	{"dataset.exclude_buildings": ["B14"]}
+without_B14	good	adviser	g2b_blocking	{"dataset.exclude_buildings": ["B14"], "adviser.decider": "llm", "adviser.mode": "blocking", "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.648, "controller": 0.6756}}
+without_B14	good	adviser	g2b_blocking_ctrl	{"dataset.exclude_buildings": ["B14"], "adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.mode": "blocking"}
+without_B14	normal	receding_horizon	planner	{"dataset.exclude_buildings": ["B14"]}
+without_B14	normal	adviser	g2b_blocking	{"dataset.exclude_buildings": ["B14"], "adviser.decider": "llm", "adviser.mode": "blocking", "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.648, "controller": 0.6756}}
+without_B14	normal	adviser	g2b_blocking_ctrl	{"dataset.exclude_buildings": ["B14"], "adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.mode": "blocking"}
+without_B14	poor	receding_horizon	planner	{"dataset.exclude_buildings": ["B14"]}
+without_B14	poor	adviser	g2b_blocking	{"dataset.exclude_buildings": ["B14"], "adviser.decider": "llm", "adviser.mode": "blocking", "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.648, "controller": 0.6756}}
+without_B14	poor	adviser	g2b_blocking_ctrl	{"dataset.exclude_buildings": ["B14"], "adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.mode": "blocking"}
+without_B14	low_battery	receding_horizon	planner	{"dataset.exclude_buildings": ["B14"]}
+without_B14	low_battery	adviser	g2b_blocking	{"dataset.exclude_buildings": ["B14"], "adviser.decider": "llm", "adviser.mode": "blocking", "llm.charged_latency": "fixed", "llm.fixed_latency_s": {"adviser": 0.648, "controller": 0.6756}}
+without_B14	low_battery	adviser	g2b_blocking_ctrl	{"dataset.exclude_buildings": ["B14"], "adviser.decider": "planner", "adviser.latency_s": 0.648, "adviser.mode": "blocking"}

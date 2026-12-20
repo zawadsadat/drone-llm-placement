@@ -1,0 +1,5 @@
+# Scenario "low_battery": normal link, 20 Wh battery.
+extends: ../default.yaml
+scenario: low_battery
+battery:
+  initial_wh: 20.0

@@ -1,0 +1,12 @@
+# Latency charged per LLM call, in seconds: the single-stream median of each model for each kind of call
+# (scripts/llm_latency.py: one request at a time, no answer cache, 300 prompts after ten warm-up calls).
+# scripts/make_llm_manifest.py writes these values into configs/manifests/llm.tsv.
+g2b:
+  adviser: 0.648
+  controller: 0.6756
+l3b:
+  adviser: 0.7409
+  controller: 0.6329
+g8b:
+  adviser: 1.5183
+  controller: 1.2944

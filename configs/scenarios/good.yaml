@@ -1,0 +1,7 @@
+# Scenario "good": base station at the base cell.
+extends: ../default.yaml
+scenario: good
+env:
+  bandwidth:
+    path_loss:
+      base_stations: [{pos_m: [5.0, 5.0], tx_power_dbm: 23.0}]

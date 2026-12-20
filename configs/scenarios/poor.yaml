@@ -1,0 +1,7 @@
+# Scenario "poor": base station 660 m from the base cell.
+extends: ../default.yaml
+scenario: poor
+env:
+  bandwidth:
+    path_loss:
+      base_stations: [{pos_m: [-461.69, -461.69], tx_power_dbm: 23.0}]

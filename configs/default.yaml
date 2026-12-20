@@ -1,0 +1,148 @@
+# Constants of the drone-inspection simulator. This file is the "normal" scenario; the files in
+# configs/scenarios/ change the link level, the battery or the buffer.
+#
+# Small-UAV regime. Anchors: the DJI Mini 3 spec sheet lists an 18.1 Wh battery and 38 min
+# maximum flight time (about 29 W on average), the DJI Matrice 4T about 49 min on a far larger
+# pack; a facade-inspection quadcopter carrying a camera and a compute module sits between them.
+# The study assumes about 100 W in forward flight, about 90 W hovering and a usable battery sized
+# for about 20 min of flight. Values marked "assumed" are assumptions to be calibrated in the
+# field; measured values name their source.
+
+scenario: normal
+
+battery:
+  initial_wh: 33.3              # assumed: about 20 min of flight at 100 W
+
+energy:
+  move_wh_per_cell: 0.278       # assumed: 10 s per cell at about 100 W forward flight
+  hover_power_w: 90.0           # assumed: hover power while analysing, transmitting or waiting for a model
+  capture_wh: 0.01              # assumed: energy of one image capture
+  inference_wh: 0.00021         # assumed: onboard detector, about 15 W module power for 0.05 s (hover is added separately)
+  compress_wh: 0.005            # assumed: energy of one onboard compression pass
+
+time:
+  move_s_per_cell: 10.0         # assumed: seconds to fly from one cell to the next
+  capture_s: 1.0                # assumed: seconds for one capture
+  inference_s: 0.05             # assumed: onboard detector time for one image
+  compress_s: 0.5               # assumed: seconds for one compression pass
+
+image:
+  full_mb: 3.59                 # mean size of an original image (measured on the validation split)
+
+compression:
+  # A ladder of four named (long side in pixels, JPEG quality) levels; a raw capture is the untouched
+  # original. size_ratio is the mean of size(level) / size(original) over the validation images.
+  # Scoring uses the per-image score file, not these means.
+  original: {long_side: 4000, quality: 100}
+  levels: [near_lossless, knee, lossy, minimal]
+  specs:
+    near_lossless: {long_side: 4000, quality: 75}
+    knee: {long_side: 1920, quality: 75}
+    lossy: {long_side: 1280, quality: 50}
+    minimal: {long_side: 640, quality: 50}
+  size_ratio:
+    near_lossless: 0.3116
+    knee: 0.0835
+    lossy: 0.024
+    minimal: 0.0061
+  accuracy:
+    near_lossless: 1.0330
+    knee: 1.0000
+    lossy: 0.9011
+    minimal: 0.7143
+
+planner:
+  # Constants shared by Greedy, the Planner and the oracles. Storage and transmit costs are not
+  # constants: they are opportunity costs derived from this file and the fitted tables at run time.
+  return_margin_frac: 0.05      # keep battery >= flight home + 5% of the initial battery
+  horizon_cells: 3              # K: cell visits per replanned sequence
+  n_candidates: 4               # nearest uncaptured cells considered at each replanning
+  bandwidth_replan_frac: 0.5    # replan when the measured rate moves by more than 50% from the planned value
+  storage_replan_frac: 0.9      # replan and flush stored images when the buffer is more than 90% full
+  move_tie_break: 0.0001        # objective penalty per cell moved (prefers nearer cells)
+  urgent_dispatch: true         # fly to a cell an urgent message names next, if the return rule allows
+  deadline_slack_frac: 0.1      # assumed: safety slack when routing an urgent image to a cell with a link
+  cost_k_t: 2.0                 # multiplier on the transmit-time cost, tuned on development seeds 100-129 with validation images
+  cost_k_s: 0.1                 # multiplier on the storage cost, tuned in the same way; (1, 1) are the untuned weights
+
+scoring:
+  timeliness:                   # both values are assumptions to be calibrated with the operator
+    deadline_s: 120.0           # an image is on time if it reaches the backend within this long of its capture
+    late_value: 0.5             # value of a late delivery relative to one on time
+
+risk:
+  loss_prob_per_mission: 0.0    # assumed probability of losing the drone during one expected flight time; 0 = off
+
+detector:
+  scores_path: data/scores/image_scores.csv   # per-image scores of both detectors (scripts/build_score_file.py)
+
+dataset:
+  pool: test                    # test | val: which images fill the building (val: tuning without a test image)
+  exclude_buildings: []         # leave these buildings' images out of the pool (building leave-out)
+
+sim:
+  stored_ops: false             # true lets COMPRESS and DISCARD act on a stored image (needed by the non-waiting adviser)
+
+llm:
+  # The LLM server (scripts/start_llm_server.sh). Environment LLM_BASE_URL, LLM_MODEL and LLM_CACHE_PATH override these.
+  base_url: http://127.0.0.1:8000/v1
+  model: granite-3.1-2b-instruct
+  power_w: 15.0                 # assumed: module power while the model generates
+  max_tokens: 200
+  temperature: 0.0
+  charged_latency: measured     # measured: each call is charged its wall-clock latency; fixed: every call is charged
+                                # fixed_latency_s[adviser | controller], the single-stream median of the model
+                                # (configs/llm_latency.yaml), for time, hover energy and inference energy
+  fixed_latency_s: null         # {adviser: s, controller: s}; set per model by configs/manifests/llm.tsv
+  history: 5                    # LLM controller: last actions shown in the prompt
+  n_candidates: 4               # LLM controller: nearest uncaptured cells offered as MOVE targets (plus one per region and one northern cell)
+  cache_path: results/llm/cache/cache.sqlite   # prompt hash -> answer; the file lives in a folder per model
+
+adviser:                        # per-image adviser (controllers/llm_adviser.py, docs/prompts.md)
+  decider: planner              # llm | planner (the controls and the decision-delay sweep) | knee_rule (store at knee, no call)
+  mode: blocking                # blocking: the drone hovers for the call (waiting adviser); hover and inference energy, the clock advances
+                                # non_blocking: the drone flies on (non-waiting adviser), the raw image waits in storage, inference energy
+                                #   only, the choice is carried out at the first decision point after the answer is ready (needs sim.stored_ops)
+                                # energy_only: the planner decides at once, inference energy charged, no delay
+  gate_p: null                  # ask the decider only when P(defect) >= gate_p; the planner handles the rest at no charge
+  latency_s: null               # decider planner: artificial decision latency per image, in seconds
+
+llm_controller:                 # the LLM picks every action (controllers/llm_controller.py)
+  charge: free                  # free: a call costs no time and no energy; charged: hover and inference power, the clock advances
+
+storage:
+  capacity_mb: 64.0             # assumed: onboard image buffer reserved for the mission
+
+base:
+  position: [0, 0]              # charging base cell (row, col)
+
+env:
+  grid_n: 10                    # N x N inspection grid
+  cell_size_m: 10.0             # assumed: side of one cell in metres (site = 100 m x 100 m); used by the link model
+  max_steps: 5000               # episode step limit (the battery, not the steps, ends a mission)
+  defect_rate: 0.15             # fraction of cells with a defect
+  regions:
+    fractions:                  # seeded per-cell region assignment weights
+      roof: 0.4
+      facade: 0.4
+      hvac: 0.2
+    priorities:                 # weight of a found defect per region
+      roof: 1.0
+      facade: 0.5
+      hvac: 2.0
+  bandwidth:
+    noise_sigma: 0.2            # per-step multiplicative log-normal noise on the cell rate
+    path_loss:                  # geometric link model (sim/link.py); every value is an assumption
+      base_stations:            # positions in metres; cell (row r, col c) is centred at ((c+0.5)*cell_size_m, (r+0.5)*cell_size_m)
+        - {pos_m: [-292.692, -292.692], tx_power_dbm: 23.0}     # link level "normal": the station is 421 m from the base cell
+      antenna_gain_db: 0.0
+      ref_loss_db: 40.0         # path loss at ref_distance_m
+      ref_distance_m: 1.0
+      exponent: 3.0             # log-distance path-loss exponent
+      shadowing_sigma_db: 6.0   # log-normal shadowing standard deviation
+      shadowing_decorr_m: 20.0  # shadowing decorrelation distance (exponential correlation)
+      noise_floor_dbm: -100.0   # receiver noise plus interference
+      bandwidth_hz: 1000000.0   # channel bandwidth
+      efficiency: 0.75          # fraction of Shannon capacity achieved
+      max_mbps: 6.0             # modem rate cap
+      snr_min_db: -5.0          # below this the cell has no link (0 Mbps)

@@ -1,0 +1,505 @@
+{
+ "description": "Worked examples of the adviser prompt: five handling decisions of the planner, one per chosen option. The text of every adviser prompt is built from these cases (controllers/llm_adviser.py); they are part of the prompt and are not regenerated.",
+ "examples": [
+  {
+   "choice": "store:knee",
+   "state": {
+    "p": 0.9999976356508099,
+    "bin": 2,
+    "priority": 0.5,
+    "battery_wh": 11.795920826160373,
+    "spare_wh": 5.682920826160372,
+    "spare_cells": 19,
+    "phi": 1.0,
+    "storage_free_mb": 62.86216599999998,
+    "storage_capacity_mb": 64.0,
+    "n_stored": 16,
+    "bandwidth_mbps": 0.0,
+    "deadline_s": 120.0,
+    "late_value": 0.5,
+    "age_s": 0.049999999999954525,
+    "deferred": false
+   },
+   "options": [
+    {
+     "name": "store:original",
+     "mode": "store",
+     "level": null,
+     "size_mb": 3.42,
+     "recall": 1.0,
+     "on_time": false
+    },
+    {
+     "name": "store:near_lossless",
+     "mode": "store",
+     "level": "near_lossless",
+     "size_mb": 1.195632,
+     "recall": 0.9995437956204379,
+     "on_time": false
+    },
+    {
+     "name": "store:knee",
+     "mode": "store",
+     "level": "knee",
+     "size_mb": 0.340974,
+     "recall": 0.9835766423357665,
+     "on_time": false
+    },
+    {
+     "name": "store:lossy",
+     "mode": "store",
+     "level": "lossy",
+     "size_mb": 0.094734,
+     "recall": 0.9429744525547445,
+     "on_time": false
+    },
+    {
+     "name": "store:minimal",
+     "mode": "store",
+     "level": "minimal",
+     "size_mb": 0.019152,
+     "recall": 0.7623175182481752,
+     "on_time": false
+    },
+    {
+     "name": "discard",
+     "mode": "discard",
+     "level": null
+    }
+   ]
+  },
+  {
+   "choice": "store:knee",
+   "state": {
+    "p": 0.2662823408755872,
+    "bin": 1,
+    "priority": 0.5,
+    "battery_wh": 12.480418855668212,
+    "spare_wh": 8.31341885566821,
+    "spare_cells": 28,
+    "phi": 1.0,
+    "storage_free_mb": 64.0,
+    "storage_capacity_mb": 64.0,
+    "n_stored": 0,
+    "bandwidth_mbps": 0.5110048362680756,
+    "deadline_s": 120.0,
+    "late_value": 0.5,
+    "age_s": 0.049999999999954525,
+    "deferred": false
+   },
+   "options": [
+    {
+     "name": "transmit:original",
+     "mode": "transmit",
+     "level": null,
+     "size_mb": 3.42,
+     "recall": 1.0,
+     "seconds": 53.54156762940461,
+     "wh": 1.3385391907351154,
+     "cells": 4.545742004805798,
+     "on_time": true
+    },
+    {
+     "name": "store:original",
+     "mode": "store",
+     "level": null,
+     "size_mb": 3.42,
+     "recall": 1.0,
+     "on_time": true
+    },
+    {
+     "name": "transmit:near_lossless",
+     "mode": "transmit",
+     "level": "near_lossless",
+     "size_mb": 1.195632,
+     "recall": 0.9976851851851852,
+     "seconds": 18.718132043239855,
+     "wh": 0.46795330108099636,
+     "cells": 1.5891914048801072,
+     "on_time": true
+    },
+    {
+     "name": "store:near_lossless",
+     "mode": "store",
+     "level": "near_lossless",
+     "size_mb": 1.195632,
+     "recall": 0.9976851851851852,
+     "on_time": true
+    },
+    {
+     "name": "transmit:knee",
+     "mode": "transmit",
+     "level": "knee",
+     "size_mb": 0.340974,
+     "recall": 0.9537037037037037,
+     "seconds": 5.33809429265164,
+     "wh": 0.133452357316291,
+     "cells": 0.45321047787913804,
+     "on_time": true
+    },
+    {
+     "name": "store:knee",
+     "mode": "store",
+     "level": "knee",
+     "size_mb": 0.340974,
+     "recall": 0.9537037037037037,
+     "on_time": true
+    },
+    {
+     "name": "transmit:lossy",
+     "mode": "transmit",
+     "level": "lossy",
+     "size_mb": 0.094734,
+     "recall": 0.8217592592592593,
+     "seconds": 1.4831014233345077,
+     "wh": 0.03707753558336269,
+     "cells": 0.1259170535331206,
+     "on_time": true
+    },
+    {
+     "name": "store:lossy",
+     "mode": "store",
+     "level": "lossy",
+     "size_mb": 0.094734,
+     "recall": 0.8217592592592593,
+     "on_time": true
+    },
+    {
+     "name": "transmit:minimal",
+     "mode": "transmit",
+     "level": "minimal",
+     "size_mb": 0.019152,
+     "recall": 0.7199074074074074,
+     "seconds": 0.2998327787246658,
+     "wh": 0.007495819468116645,
+     "cells": 0.02545615522691247,
+     "on_time": true
+    },
+    {
+     "name": "store:minimal",
+     "mode": "store",
+     "level": "minimal",
+     "size_mb": 0.019152,
+     "recall": 0.7199074074074074,
+     "on_time": true
+    },
+    {
+     "name": "discard",
+     "mode": "discard",
+     "level": null
+    }
+   ]
+  },
+  {
+   "choice": "store:lossy",
+   "state": {
+    "p": 0.05766393351878983,
+    "bin": 0,
+    "priority": 0.5,
+    "battery_wh": 12.679300826160375,
+    "spare_wh": 7.400300826160374,
+    "spare_cells": 25,
+    "phi": 1.0,
+    "storage_free_mb": 63.070785999999984,
+    "storage_capacity_mb": 64.0,
+    "n_stored": 13,
+    "bandwidth_mbps": 0.0,
+    "deadline_s": 120.0,
+    "late_value": 0.5,
+    "age_s": 0.049999999999954525,
+    "deferred": false
+   },
+   "options": [
+    {
+     "name": "store:original",
+     "mode": "store",
+     "level": null,
+     "size_mb": 3.42,
+     "recall": 1.0,
+     "on_time": false
+    },
+    {
+     "name": "store:near_lossless",
+     "mode": "store",
+     "level": "near_lossless",
+     "size_mb": 1.195632,
+     "recall": 0.9591346153846154,
+     "on_time": false
+    },
+    {
+     "name": "store:knee",
+     "mode": "store",
+     "level": "knee",
+     "size_mb": 0.340974,
+     "recall": 0.9519230769230769,
+     "on_time": false
+    },
+    {
+     "name": "store:lossy",
+     "mode": "store",
+     "level": "lossy",
+     "size_mb": 0.094734,
+     "recall": 0.8918269230769231,
+     "on_time": false
+    },
+    {
+     "name": "store:minimal",
+     "mode": "store",
+     "level": "minimal",
+     "size_mb": 0.019152,
+     "recall": 0.6706730769230769,
+     "on_time": false
+    },
+    {
+     "name": "discard",
+     "mode": "discard",
+     "level": null
+    }
+   ]
+  },
+  {
+   "choice": "store:minimal",
+   "state": {
+    "p": 0.00802145600664534,
+    "bin": 0,
+    "priority": 0.5,
+    "battery_wh": 32.110699999999994,
+    "spare_wh": 29.333699999999993,
+    "spare_cells": 99,
+    "phi": 1.0,
+    "storage_free_mb": 63.696645999999994,
+    "storage_capacity_mb": 64.0,
+    "n_stored": 4,
+    "bandwidth_mbps": 0.4575480104662633,
+    "deadline_s": 120.0,
+    "late_value": 0.5,
+    "age_s": 0.04999999999999716,
+    "deferred": false
+   },
+   "options": [
+    {
+     "name": "transmit:original",
+     "mode": "transmit",
+     "level": null,
+     "size_mb": 3.42,
+     "recall": 1.0,
+     "seconds": 59.79700353656625,
+     "wh": 1.4949250884141563,
+     "cells": 5.0768358636628275,
+     "on_time": true
+    },
+    {
+     "name": "store:original",
+     "mode": "store",
+     "level": null,
+     "size_mb": 3.42,
+     "recall": 1.0,
+     "on_time": true
+    },
+    {
+     "name": "transmit:near_lossless",
+     "mode": "transmit",
+     "level": "near_lossless",
+     "size_mb": 1.195632,
+     "recall": 0.9591346153846154,
+     "seconds": 20.90503243638356,
+     "wh": 0.522625810909589,
+     "cells": 1.7748618179365245,
+     "on_time": true
+    },
+    {
+     "name": "store:near_lossless",
+     "mode": "store",
+     "level": "near_lossless",
+     "size_mb": 1.195632,
+     "recall": 0.9591346153846154,
+     "on_time": true
+    },
+    {
+     "name": "transmit:knee",
+     "mode": "transmit",
+     "level": "knee",
+     "size_mb": 0.340974,
+     "recall": 0.9519230769230769,
+     "seconds": 5.961761252595656,
+     "wh": 0.14904403131489138,
+     "cells": 0.506160535607184,
+     "on_time": true
+    },
+    {
+     "name": "store:knee",
+     "mode": "store",
+     "level": "knee",
+     "size_mb": 0.340974,
+     "recall": 0.9519230769230769,
+     "on_time": true
+    },
+    {
+     "name": "transmit:lossy",
+     "mode": "transmit",
+     "level": "lossy",
+     "size_mb": 0.094734,
+     "recall": 0.8918269230769231,
+     "seconds": 1.6563769979628853,
+     "wh": 0.041409424949072134,
+     "cells": 0.14062835342346033,
+     "on_time": true
+    },
+    {
+     "name": "store:lossy",
+     "mode": "store",
+     "level": "lossy",
+     "size_mb": 0.094734,
+     "recall": 0.8918269230769231,
+     "on_time": true
+    },
+    {
+     "name": "transmit:minimal",
+     "mode": "transmit",
+     "level": "minimal",
+     "size_mb": 0.019152,
+     "recall": 0.6706730769230769,
+     "seconds": 0.334863219804771,
+     "wh": 0.008371580495119275,
+     "cells": 0.028430280836511838,
+     "on_time": true
+    },
+    {
+     "name": "store:minimal",
+     "mode": "store",
+     "level": "minimal",
+     "size_mb": 0.019152,
+     "recall": 0.6706730769230769,
+     "on_time": true
+    },
+    {
+     "name": "discard",
+     "mode": "discard",
+     "level": null
+    }
+   ]
+  },
+  {
+   "choice": "store:near_lossless",
+   "state": {
+    "p": 0.9999305970684484,
+    "bin": 2,
+    "priority": 1.0,
+    "battery_wh": 23.76943653365804,
+    "spare_wh": 19.046436533658042,
+    "spare_cells": 64,
+    "phi": 1.0,
+    "storage_free_mb": 64.0,
+    "storage_capacity_mb": 64.0,
+    "n_stored": 0,
+    "bandwidth_mbps": 0.4207896113763008,
+    "deadline_s": 120.0,
+    "late_value": 0.5,
+    "age_s": 0.05000000000001137,
+    "deferred": false
+   },
+   "options": [
+    {
+     "name": "transmit:original",
+     "mode": "transmit",
+     "level": null,
+     "size_mb": 3.42,
+     "recall": 1.0,
+     "seconds": 65.02061662243057,
+     "wh": 1.6255154155607643,
+     "cells": 5.520326752566611,
+     "on_time": true
+    },
+    {
+     "name": "store:original",
+     "mode": "store",
+     "level": null,
+     "size_mb": 3.42,
+     "recall": 1.0,
+     "on_time": true
+    },
+    {
+     "name": "transmit:near_lossless",
+     "mode": "transmit",
+     "level": "near_lossless",
+     "size_mb": 1.195632,
+     "recall": 0.9995437956204379,
+     "seconds": 22.731207571201725,
+     "wh": 0.5682801892800431,
+     "cells": 1.929906232697287,
+     "on_time": true
+    },
+    {
+     "name": "store:near_lossless",
+     "mode": "store",
+     "level": "near_lossless",
+     "size_mb": 1.195632,
+     "recall": 0.9995437956204379,
+     "on_time": true
+    },
+    {
+     "name": "transmit:knee",
+     "mode": "transmit",
+     "level": "knee",
+     "size_mb": 0.340974,
+     "recall": 0.9835766423357665,
+     "seconds": 6.482555477256327,
+     "wh": 0.1620638869314082,
+     "cells": 0.5503765772308911,
+     "on_time": true
+    },
+    {
+     "name": "store:knee",
+     "mode": "store",
+     "level": "knee",
+     "size_mb": 0.340974,
+     "recall": 0.9835766423357665,
+     "on_time": true
+    },
+    {
+     "name": "transmit:lossy",
+     "mode": "transmit",
+     "level": "lossy",
+     "size_mb": 0.094734,
+     "recall": 0.9429744525547445,
+     "seconds": 1.8010710804413266,
+     "wh": 0.045026777011033164,
+     "cells": 0.1529130510460951,
+     "on_time": true
+    },
+    {
+     "name": "store:lossy",
+     "mode": "store",
+     "level": "lossy",
+     "size_mb": 0.094734,
+     "recall": 0.9429744525547445,
+     "on_time": true
+    },
+    {
+     "name": "transmit:minimal",
+     "mode": "transmit",
+     "level": "minimal",
+     "size_mb": 0.019152,
+     "recall": 0.7623175182481752,
+     "seconds": 0.36411545308561116,
+     "wh": 0.00910288632714028,
+     "cells": 0.03091382981437302,
+     "on_time": true
+    },
+    {
+     "name": "store:minimal",
+     "mode": "store",
+     "level": "minimal",
+     "size_mb": 0.019152,
+     "recall": 0.7623175182481752,
+     "on_time": true
+    },
+    {
+     "name": "discard",
+     "mode": "discard",
+     "level": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,357 @@
+link	good	relay	relay	{}
+link	good	greedy	greedy	{}
+link	good	receding_horizon	receding_horizon	{}
+link	good	oracle_visit	oracle_visit	{}
+link	good	oracle_skip	oracle_skip	{}
+link	normal	relay	relay	{}
+link	normal	greedy	greedy	{}
+link	normal	receding_horizon	receding_horizon	{}
+link	normal	oracle_visit	oracle_visit	{}
+link	normal	oracle_skip	oracle_skip	{}
+link	poor	relay	relay	{}
+link	poor	greedy	greedy	{}
+link	poor	receding_horizon	receding_horizon	{}
+link	poor	oracle_visit	oracle_visit	{}
+link	poor	oracle_skip	oracle_skip	{}
+link	none	relay	relay	{}
+link	none	greedy	greedy	{}
+link	none	receding_horizon	receding_horizon	{}
+link	none	oracle_visit	oracle_visit	{}
+link	none	oracle_skip	oracle_skip	{}
+stress	low_battery	relay	relay	{}
+stress	low_battery	greedy	greedy	{}
+stress	low_battery	receding_horizon	receding_horizon	{}
+stress	low_battery	oracle_visit	oracle_visit	{}
+stress	low_battery	oracle_skip	oracle_skip	{}
+stress	poor_tight	relay	relay	{}
+stress	poor_tight	greedy	greedy	{}
+stress	poor_tight	receding_horizon	receding_horizon	{}
+stress	poor_tight	oracle_visit	oracle_visit	{}
+stress	poor_tight	oracle_skip	oracle_skip	{}
+stress	none_tight	relay	relay	{}
+stress	none_tight	greedy	greedy	{}
+stress	none_tight	receding_horizon	receding_horizon	{}
+stress	none_tight	oracle_visit	oracle_visit	{}
+stress	none_tight	oracle_skip	oracle_skip	{}
+distance	good	relay	dl60/d0/relay	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [5.0, 5.0], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	greedy	dl60/d0/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [5.0, 5.0], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	receding_horizon	dl60/d0/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [5.0, 5.0], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	oracle_skip	dl60/d0/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [5.0, 5.0], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	relay	dl60/d200/relay	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-136.421, -136.421], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	greedy	dl60/d200/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-136.421, -136.421], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	receding_horizon	dl60/d200/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-136.421, -136.421], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	oracle_skip	dl60/d200/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-136.421, -136.421], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	relay	dl60/d300/relay	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-207.132, -207.132], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	greedy	dl60/d300/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-207.132, -207.132], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	receding_horizon	dl60/d300/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-207.132, -207.132], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	oracle_skip	dl60/d300/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-207.132, -207.132], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	relay	dl60/d400/relay	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-277.843, -277.843], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	greedy	dl60/d400/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-277.843, -277.843], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	receding_horizon	dl60/d400/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-277.843, -277.843], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	oracle_skip	dl60/d400/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-277.843, -277.843], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	relay	dl60/d500/relay	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-348.553, -348.553], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	greedy	dl60/d500/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-348.553, -348.553], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	receding_horizon	dl60/d500/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-348.553, -348.553], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	oracle_skip	dl60/d500/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-348.553, -348.553], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	relay	dl60/d600/relay	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-419.264, -419.264], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	greedy	dl60/d600/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-419.264, -419.264], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	receding_horizon	dl60/d600/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-419.264, -419.264], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	oracle_skip	dl60/d600/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-419.264, -419.264], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	relay	dl60/d700/relay	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-489.975, -489.975], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	greedy	dl60/d700/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-489.975, -489.975], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	receding_horizon	dl60/d700/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-489.975, -489.975], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	oracle_skip	dl60/d700/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-489.975, -489.975], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	relay	dl60/d800/relay	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-560.685, -560.685], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	greedy	dl60/d800/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-560.685, -560.685], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	receding_horizon	dl60/d800/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-560.685, -560.685], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	oracle_skip	dl60/d800/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-560.685, -560.685], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	relay	dl60/d1000/relay	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-702.107, -702.107], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	greedy	dl60/d1000/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-702.107, -702.107], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	receding_horizon	dl60/d1000/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-702.107, -702.107], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	oracle_skip	dl60/d1000/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-702.107, -702.107], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0}
+distance	good	relay	dl120/d0/relay	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [5.0, 5.0], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	greedy	dl120/d0/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [5.0, 5.0], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	receding_horizon	dl120/d0/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [5.0, 5.0], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	oracle_skip	dl120/d0/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [5.0, 5.0], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	relay	dl120/d200/relay	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-136.421, -136.421], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	greedy	dl120/d200/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-136.421, -136.421], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	receding_horizon	dl120/d200/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-136.421, -136.421], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	oracle_skip	dl120/d200/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-136.421, -136.421], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	relay	dl120/d300/relay	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-207.132, -207.132], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	greedy	dl120/d300/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-207.132, -207.132], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	receding_horizon	dl120/d300/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-207.132, -207.132], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	oracle_skip	dl120/d300/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-207.132, -207.132], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	relay	dl120/d400/relay	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-277.843, -277.843], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	greedy	dl120/d400/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-277.843, -277.843], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	receding_horizon	dl120/d400/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-277.843, -277.843], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	oracle_skip	dl120/d400/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-277.843, -277.843], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	relay	dl120/d500/relay	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-348.553, -348.553], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	greedy	dl120/d500/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-348.553, -348.553], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	receding_horizon	dl120/d500/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-348.553, -348.553], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	oracle_skip	dl120/d500/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-348.553, -348.553], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	relay	dl120/d600/relay	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-419.264, -419.264], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	greedy	dl120/d600/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-419.264, -419.264], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	receding_horizon	dl120/d600/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-419.264, -419.264], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	oracle_skip	dl120/d600/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-419.264, -419.264], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	relay	dl120/d700/relay	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-489.975, -489.975], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	greedy	dl120/d700/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-489.975, -489.975], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	receding_horizon	dl120/d700/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-489.975, -489.975], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	oracle_skip	dl120/d700/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-489.975, -489.975], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	relay	dl120/d800/relay	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-560.685, -560.685], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	greedy	dl120/d800/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-560.685, -560.685], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	receding_horizon	dl120/d800/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-560.685, -560.685], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	oracle_skip	dl120/d800/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-560.685, -560.685], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	relay	dl120/d1000/relay	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-702.107, -702.107], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	greedy	dl120/d1000/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-702.107, -702.107], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	receding_horizon	dl120/d1000/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-702.107, -702.107], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	oracle_skip	dl120/d1000/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-702.107, -702.107], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0}
+distance	good	relay	dl300/d0/relay	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [5.0, 5.0], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	greedy	dl300/d0/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [5.0, 5.0], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	receding_horizon	dl300/d0/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [5.0, 5.0], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	oracle_skip	dl300/d0/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [5.0, 5.0], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	relay	dl300/d200/relay	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-136.421, -136.421], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	greedy	dl300/d200/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-136.421, -136.421], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	receding_horizon	dl300/d200/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-136.421, -136.421], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	oracle_skip	dl300/d200/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-136.421, -136.421], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	relay	dl300/d300/relay	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-207.132, -207.132], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	greedy	dl300/d300/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-207.132, -207.132], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	receding_horizon	dl300/d300/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-207.132, -207.132], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	oracle_skip	dl300/d300/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-207.132, -207.132], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	relay	dl300/d400/relay	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-277.843, -277.843], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	greedy	dl300/d400/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-277.843, -277.843], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	receding_horizon	dl300/d400/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-277.843, -277.843], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	oracle_skip	dl300/d400/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-277.843, -277.843], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	relay	dl300/d500/relay	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-348.553, -348.553], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	greedy	dl300/d500/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-348.553, -348.553], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	receding_horizon	dl300/d500/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-348.553, -348.553], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	oracle_skip	dl300/d500/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-348.553, -348.553], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	relay	dl300/d600/relay	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-419.264, -419.264], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	greedy	dl300/d600/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-419.264, -419.264], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	receding_horizon	dl300/d600/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-419.264, -419.264], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	oracle_skip	dl300/d600/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-419.264, -419.264], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	relay	dl300/d700/relay	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-489.975, -489.975], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	greedy	dl300/d700/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-489.975, -489.975], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	receding_horizon	dl300/d700/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-489.975, -489.975], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	oracle_skip	dl300/d700/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-489.975, -489.975], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	relay	dl300/d800/relay	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-560.685, -560.685], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	greedy	dl300/d800/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-560.685, -560.685], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	receding_horizon	dl300/d800/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-560.685, -560.685], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	oracle_skip	dl300/d800/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-560.685, -560.685], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	relay	dl300/d1000/relay	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-702.107, -702.107], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	greedy	dl300/d1000/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-702.107, -702.107], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	receding_horizon	dl300/d1000/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-702.107, -702.107], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+distance	good	oracle_skip	dl300/d1000/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-702.107, -702.107], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0}
+leaveout	good	relay	without_B14/relay	{"dataset.exclude_buildings": ["B14"]}
+leaveout	good	greedy	without_B14/greedy	{"dataset.exclude_buildings": ["B14"]}
+leaveout	good	receding_horizon	without_B14/receding_horizon	{"dataset.exclude_buildings": ["B14"]}
+leaveout	good	oracle_skip	without_B14/oracle_skip	{"dataset.exclude_buildings": ["B14"]}
+leaveout	good	relay	without_B19/relay	{"dataset.exclude_buildings": ["B19"]}
+leaveout	good	greedy	without_B19/greedy	{"dataset.exclude_buildings": ["B19"]}
+leaveout	good	receding_horizon	without_B19/receding_horizon	{"dataset.exclude_buildings": ["B19"]}
+leaveout	good	oracle_skip	without_B19/oracle_skip	{"dataset.exclude_buildings": ["B19"]}
+leaveout	good	relay	without_B27/relay	{"dataset.exclude_buildings": ["B27"]}
+leaveout	good	greedy	without_B27/greedy	{"dataset.exclude_buildings": ["B27"]}
+leaveout	good	receding_horizon	without_B27/receding_horizon	{"dataset.exclude_buildings": ["B27"]}
+leaveout	good	oracle_skip	without_B27/oracle_skip	{"dataset.exclude_buildings": ["B27"]}
+leaveout	good	relay	without_B38/relay	{"dataset.exclude_buildings": ["B38"]}
+leaveout	good	greedy	without_B38/greedy	{"dataset.exclude_buildings": ["B38"]}
+leaveout	good	receding_horizon	without_B38/receding_horizon	{"dataset.exclude_buildings": ["B38"]}
+leaveout	good	oracle_skip	without_B38/oracle_skip	{"dataset.exclude_buildings": ["B38"]}
+leaveout	good	relay	without_B41/relay	{"dataset.exclude_buildings": ["B41"]}
+leaveout	good	greedy	without_B41/greedy	{"dataset.exclude_buildings": ["B41"]}
+leaveout	good	receding_horizon	without_B41/receding_horizon	{"dataset.exclude_buildings": ["B41"]}
+leaveout	good	oracle_skip	without_B41/oracle_skip	{"dataset.exclude_buildings": ["B41"]}
+leaveout	normal	relay	without_B14/relay	{"dataset.exclude_buildings": ["B14"]}
+leaveout	normal	greedy	without_B14/greedy	{"dataset.exclude_buildings": ["B14"]}
+leaveout	normal	receding_horizon	without_B14/receding_horizon	{"dataset.exclude_buildings": ["B14"]}
+leaveout	normal	oracle_skip	without_B14/oracle_skip	{"dataset.exclude_buildings": ["B14"]}
+leaveout	normal	relay	without_B19/relay	{"dataset.exclude_buildings": ["B19"]}
+leaveout	normal	greedy	without_B19/greedy	{"dataset.exclude_buildings": ["B19"]}
+leaveout	normal	receding_horizon	without_B19/receding_horizon	{"dataset.exclude_buildings": ["B19"]}
+leaveout	normal	oracle_skip	without_B19/oracle_skip	{"dataset.exclude_buildings": ["B19"]}
+leaveout	normal	relay	without_B27/relay	{"dataset.exclude_buildings": ["B27"]}
+leaveout	normal	greedy	without_B27/greedy	{"dataset.exclude_buildings": ["B27"]}
+leaveout	normal	receding_horizon	without_B27/receding_horizon	{"dataset.exclude_buildings": ["B27"]}
+leaveout	normal	oracle_skip	without_B27/oracle_skip	{"dataset.exclude_buildings": ["B27"]}
+leaveout	normal	relay	without_B38/relay	{"dataset.exclude_buildings": ["B38"]}
+leaveout	normal	greedy	without_B38/greedy	{"dataset.exclude_buildings": ["B38"]}
+leaveout	normal	receding_horizon	without_B38/receding_horizon	{"dataset.exclude_buildings": ["B38"]}
+leaveout	normal	oracle_skip	without_B38/oracle_skip	{"dataset.exclude_buildings": ["B38"]}
+leaveout	normal	relay	without_B41/relay	{"dataset.exclude_buildings": ["B41"]}
+leaveout	normal	greedy	without_B41/greedy	{"dataset.exclude_buildings": ["B41"]}
+leaveout	normal	receding_horizon	without_B41/receding_horizon	{"dataset.exclude_buildings": ["B41"]}
+leaveout	normal	oracle_skip	without_B41/oracle_skip	{"dataset.exclude_buildings": ["B41"]}
+leaveout	poor	relay	without_B14/relay	{"dataset.exclude_buildings": ["B14"]}
+leaveout	poor	greedy	without_B14/greedy	{"dataset.exclude_buildings": ["B14"]}
+leaveout	poor	receding_horizon	without_B14/receding_horizon	{"dataset.exclude_buildings": ["B14"]}
+leaveout	poor	oracle_skip	without_B14/oracle_skip	{"dataset.exclude_buildings": ["B14"]}
+leaveout	poor	relay	without_B19/relay	{"dataset.exclude_buildings": ["B19"]}
+leaveout	poor	greedy	without_B19/greedy	{"dataset.exclude_buildings": ["B19"]}
+leaveout	poor	receding_horizon	without_B19/receding_horizon	{"dataset.exclude_buildings": ["B19"]}
+leaveout	poor	oracle_skip	without_B19/oracle_skip	{"dataset.exclude_buildings": ["B19"]}
+leaveout	poor	relay	without_B27/relay	{"dataset.exclude_buildings": ["B27"]}
+leaveout	poor	greedy	without_B27/greedy	{"dataset.exclude_buildings": ["B27"]}
+leaveout	poor	receding_horizon	without_B27/receding_horizon	{"dataset.exclude_buildings": ["B27"]}
+leaveout	poor	oracle_skip	without_B27/oracle_skip	{"dataset.exclude_buildings": ["B27"]}
+leaveout	poor	relay	without_B38/relay	{"dataset.exclude_buildings": ["B38"]}
+leaveout	poor	greedy	without_B38/greedy	{"dataset.exclude_buildings": ["B38"]}
+leaveout	poor	receding_horizon	without_B38/receding_horizon	{"dataset.exclude_buildings": ["B38"]}
+leaveout	poor	oracle_skip	without_B38/oracle_skip	{"dataset.exclude_buildings": ["B38"]}
+leaveout	poor	relay	without_B41/relay	{"dataset.exclude_buildings": ["B41"]}
+leaveout	poor	greedy	without_B41/greedy	{"dataset.exclude_buildings": ["B41"]}
+leaveout	poor	receding_horizon	without_B41/receding_horizon	{"dataset.exclude_buildings": ["B41"]}
+leaveout	poor	oracle_skip	without_B41/oracle_skip	{"dataset.exclude_buildings": ["B41"]}
+link_k11	good	greedy	greedy	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+link_k11	good	receding_horizon	receding_horizon	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+link_k11	good	oracle_visit	oracle_visit	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+link_k11	good	oracle_skip	oracle_skip	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+link_k11	normal	greedy	greedy	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+link_k11	normal	receding_horizon	receding_horizon	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+link_k11	normal	oracle_visit	oracle_visit	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+link_k11	normal	oracle_skip	oracle_skip	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+link_k11	poor	greedy	greedy	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+link_k11	poor	receding_horizon	receding_horizon	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+link_k11	poor	oracle_visit	oracle_visit	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+link_k11	poor	oracle_skip	oracle_skip	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+link_k11	none	greedy	greedy	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+link_k11	none	receding_horizon	receding_horizon	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+link_k11	none	oracle_visit	oracle_visit	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+link_k11	none	oracle_skip	oracle_skip	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+stress_k11	low_battery	greedy	greedy	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+stress_k11	low_battery	receding_horizon	receding_horizon	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+stress_k11	low_battery	oracle_visit	oracle_visit	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+stress_k11	low_battery	oracle_skip	oracle_skip	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+stress_k11	poor_tight	greedy	greedy	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+stress_k11	poor_tight	receding_horizon	receding_horizon	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+stress_k11	poor_tight	oracle_visit	oracle_visit	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+stress_k11	poor_tight	oracle_skip	oracle_skip	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+stress_k11	none_tight	greedy	greedy	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+stress_k11	none_tight	receding_horizon	receding_horizon	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+stress_k11	none_tight	oracle_visit	oracle_visit	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+stress_k11	none_tight	oracle_skip	oracle_skip	{"planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	greedy	dl60/d0/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [5.0, 5.0], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	receding_horizon	dl60/d0/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [5.0, 5.0], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	oracle_skip	dl60/d0/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [5.0, 5.0], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	greedy	dl60/d200/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-136.421, -136.421], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	receding_horizon	dl60/d200/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-136.421, -136.421], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	oracle_skip	dl60/d200/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-136.421, -136.421], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	greedy	dl60/d300/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-207.132, -207.132], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	receding_horizon	dl60/d300/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-207.132, -207.132], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	oracle_skip	dl60/d300/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-207.132, -207.132], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	greedy	dl60/d400/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-277.843, -277.843], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	receding_horizon	dl60/d400/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-277.843, -277.843], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	oracle_skip	dl60/d400/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-277.843, -277.843], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	greedy	dl60/d500/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-348.553, -348.553], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	receding_horizon	dl60/d500/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-348.553, -348.553], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	oracle_skip	dl60/d500/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-348.553, -348.553], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	greedy	dl60/d600/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-419.264, -419.264], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	receding_horizon	dl60/d600/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-419.264, -419.264], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	oracle_skip	dl60/d600/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-419.264, -419.264], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	greedy	dl60/d700/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-489.975, -489.975], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	receding_horizon	dl60/d700/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-489.975, -489.975], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	oracle_skip	dl60/d700/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-489.975, -489.975], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	greedy	dl60/d800/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-560.685, -560.685], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	receding_horizon	dl60/d800/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-560.685, -560.685], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	oracle_skip	dl60/d800/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-560.685, -560.685], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	greedy	dl60/d1000/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-702.107, -702.107], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	receding_horizon	dl60/d1000/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-702.107, -702.107], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	oracle_skip	dl60/d1000/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-702.107, -702.107], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 60.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	greedy	dl120/d0/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [5.0, 5.0], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	receding_horizon	dl120/d0/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [5.0, 5.0], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	oracle_skip	dl120/d0/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [5.0, 5.0], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	greedy	dl120/d200/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-136.421, -136.421], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	receding_horizon	dl120/d200/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-136.421, -136.421], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	oracle_skip	dl120/d200/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-136.421, -136.421], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	greedy	dl120/d300/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-207.132, -207.132], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	receding_horizon	dl120/d300/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-207.132, -207.132], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	oracle_skip	dl120/d300/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-207.132, -207.132], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	greedy	dl120/d400/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-277.843, -277.843], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	receding_horizon	dl120/d400/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-277.843, -277.843], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	oracle_skip	dl120/d400/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-277.843, -277.843], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	greedy	dl120/d500/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-348.553, -348.553], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	receding_horizon	dl120/d500/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-348.553, -348.553], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	oracle_skip	dl120/d500/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-348.553, -348.553], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	greedy	dl120/d600/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-419.264, -419.264], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	receding_horizon	dl120/d600/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-419.264, -419.264], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	oracle_skip	dl120/d600/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-419.264, -419.264], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	greedy	dl120/d700/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-489.975, -489.975], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	receding_horizon	dl120/d700/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-489.975, -489.975], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	oracle_skip	dl120/d700/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-489.975, -489.975], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	greedy	dl120/d800/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-560.685, -560.685], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	receding_horizon	dl120/d800/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-560.685, -560.685], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	oracle_skip	dl120/d800/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-560.685, -560.685], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	greedy	dl120/d1000/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-702.107, -702.107], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	receding_horizon	dl120/d1000/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-702.107, -702.107], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	oracle_skip	dl120/d1000/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-702.107, -702.107], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 120.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	greedy	dl300/d0/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [5.0, 5.0], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	receding_horizon	dl300/d0/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [5.0, 5.0], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	oracle_skip	dl300/d0/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [5.0, 5.0], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	greedy	dl300/d200/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-136.421, -136.421], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	receding_horizon	dl300/d200/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-136.421, -136.421], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	oracle_skip	dl300/d200/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-136.421, -136.421], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	greedy	dl300/d300/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-207.132, -207.132], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	receding_horizon	dl300/d300/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-207.132, -207.132], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	oracle_skip	dl300/d300/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-207.132, -207.132], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	greedy	dl300/d400/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-277.843, -277.843], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	receding_horizon	dl300/d400/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-277.843, -277.843], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	oracle_skip	dl300/d400/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-277.843, -277.843], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	greedy	dl300/d500/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-348.553, -348.553], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	receding_horizon	dl300/d500/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-348.553, -348.553], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	oracle_skip	dl300/d500/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-348.553, -348.553], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	greedy	dl300/d600/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-419.264, -419.264], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	receding_horizon	dl300/d600/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-419.264, -419.264], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	oracle_skip	dl300/d600/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-419.264, -419.264], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	greedy	dl300/d700/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-489.975, -489.975], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	receding_horizon	dl300/d700/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-489.975, -489.975], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	oracle_skip	dl300/d700/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-489.975, -489.975], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	greedy	dl300/d800/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-560.685, -560.685], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	receding_horizon	dl300/d800/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-560.685, -560.685], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	oracle_skip	dl300/d800/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-560.685, -560.685], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	greedy	dl300/d1000/greedy	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-702.107, -702.107], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	receding_horizon	dl300/d1000/receding_horizon	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-702.107, -702.107], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+distance_k11	good	oracle_skip	dl300/d1000/oracle_skip	{"env.bandwidth.path_loss.base_stations": [{"pos_m": [-702.107, -702.107], "tx_power_dbm": 23.0}], "scoring.timeliness.deadline_s": 300.0, "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	good	greedy	without_B14/greedy	{"dataset.exclude_buildings": ["B14"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	good	receding_horizon	without_B14/receding_horizon	{"dataset.exclude_buildings": ["B14"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	good	oracle_skip	without_B14/oracle_skip	{"dataset.exclude_buildings": ["B14"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	good	greedy	without_B19/greedy	{"dataset.exclude_buildings": ["B19"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	good	receding_horizon	without_B19/receding_horizon	{"dataset.exclude_buildings": ["B19"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	good	oracle_skip	without_B19/oracle_skip	{"dataset.exclude_buildings": ["B19"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	good	greedy	without_B27/greedy	{"dataset.exclude_buildings": ["B27"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	good	receding_horizon	without_B27/receding_horizon	{"dataset.exclude_buildings": ["B27"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	good	oracle_skip	without_B27/oracle_skip	{"dataset.exclude_buildings": ["B27"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	good	greedy	without_B38/greedy	{"dataset.exclude_buildings": ["B38"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	good	receding_horizon	without_B38/receding_horizon	{"dataset.exclude_buildings": ["B38"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	good	oracle_skip	without_B38/oracle_skip	{"dataset.exclude_buildings": ["B38"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	good	greedy	without_B41/greedy	{"dataset.exclude_buildings": ["B41"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	good	receding_horizon	without_B41/receding_horizon	{"dataset.exclude_buildings": ["B41"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	good	oracle_skip	without_B41/oracle_skip	{"dataset.exclude_buildings": ["B41"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	normal	greedy	without_B14/greedy	{"dataset.exclude_buildings": ["B14"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	normal	receding_horizon	without_B14/receding_horizon	{"dataset.exclude_buildings": ["B14"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	normal	oracle_skip	without_B14/oracle_skip	{"dataset.exclude_buildings": ["B14"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	normal	greedy	without_B19/greedy	{"dataset.exclude_buildings": ["B19"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	normal	receding_horizon	without_B19/receding_horizon	{"dataset.exclude_buildings": ["B19"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	normal	oracle_skip	without_B19/oracle_skip	{"dataset.exclude_buildings": ["B19"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	normal	greedy	without_B27/greedy	{"dataset.exclude_buildings": ["B27"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	normal	receding_horizon	without_B27/receding_horizon	{"dataset.exclude_buildings": ["B27"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	normal	oracle_skip	without_B27/oracle_skip	{"dataset.exclude_buildings": ["B27"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	normal	greedy	without_B38/greedy	{"dataset.exclude_buildings": ["B38"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	normal	receding_horizon	without_B38/receding_horizon	{"dataset.exclude_buildings": ["B38"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	normal	oracle_skip	without_B38/oracle_skip	{"dataset.exclude_buildings": ["B38"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	normal	greedy	without_B41/greedy	{"dataset.exclude_buildings": ["B41"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	normal	receding_horizon	without_B41/receding_horizon	{"dataset.exclude_buildings": ["B41"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	normal	oracle_skip	without_B41/oracle_skip	{"dataset.exclude_buildings": ["B41"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	poor	greedy	without_B14/greedy	{"dataset.exclude_buildings": ["B14"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	poor	receding_horizon	without_B14/receding_horizon	{"dataset.exclude_buildings": ["B14"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	poor	oracle_skip	without_B14/oracle_skip	{"dataset.exclude_buildings": ["B14"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	poor	greedy	without_B19/greedy	{"dataset.exclude_buildings": ["B19"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	poor	receding_horizon	without_B19/receding_horizon	{"dataset.exclude_buildings": ["B19"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	poor	oracle_skip	without_B19/oracle_skip	{"dataset.exclude_buildings": ["B19"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	poor	greedy	without_B27/greedy	{"dataset.exclude_buildings": ["B27"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	poor	receding_horizon	without_B27/receding_horizon	{"dataset.exclude_buildings": ["B27"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	poor	oracle_skip	without_B27/oracle_skip	{"dataset.exclude_buildings": ["B27"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	poor	greedy	without_B38/greedy	{"dataset.exclude_buildings": ["B38"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	poor	receding_horizon	without_B38/receding_horizon	{"dataset.exclude_buildings": ["B38"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	poor	oracle_skip	without_B38/oracle_skip	{"dataset.exclude_buildings": ["B38"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	poor	greedy	without_B41/greedy	{"dataset.exclude_buildings": ["B41"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	poor	receding_horizon	without_B41/receding_horizon	{"dataset.exclude_buildings": ["B41"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}
+leaveout_k11	poor	oracle_skip	without_B41/oracle_skip	{"dataset.exclude_buildings": ["B41"], "planner.cost_k_t": 1.0, "planner.cost_k_s": 1.0}

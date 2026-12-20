@@ -1,0 +1,11 @@
+# Settings of the message study (scripts/messages_*.py).
+with_reason:                    # whether the reading prompt of a model asks for a one-sentence reason first
+  g2b: true
+  l3b: true
+  g8b: false
+latency_s:                      # seconds charged for one reading: single-stream median of each model with its prompt
+  g2b: 0.6116
+  l3b: 0.7207
+  g8b: 1.1575
+max_tokens: 300
+temperature: 0.0

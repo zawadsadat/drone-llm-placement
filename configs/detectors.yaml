@@ -1,0 +1,24 @@
+# Training and measurement recipe of the two detectors (Ultralytics YOLOv8, COCO-pretrained weights).
+# The backend detector runs on the ground on the image as delivered; the onboard detector runs on the
+# drone on the original image. Everything not listed here is the Ultralytics default.
+train:
+  epochs: 60
+  seed: 0
+  amp: true
+  devices: [0, 1]              # batch sizes below are totals over these devices (two 32 GB GPUs)
+  workers: 8
+  # the kept weights are Ultralytics' best.pt, chosen on the validation split
+models:
+  backend: {weights: yolov8m.pt, imgsz: 1280, batch: 16}
+  onboard: {weights: yolov8n.pt, imgsz: 640, batch: 64}
+predict:
+  conf: 0.001                  # an image's score is its largest box confidence at conf >= this, 0 with no box
+                               # (half precision on a GPU, full precision on a CPU)
+sweep:
+  # Compression sweep on the test split: every long side at every quality, plus the full-resolution
+  # reference qualities. The validation split is measured at the five ladder levels of configs/default.yaml.
+  original: {long_side: 4000, quality: 100}
+  long_sides: [4000, 2560, 1920, 1280, 960, 640]
+  qualities: [75, 50]
+  reference_qualities: [100, 95, 75, 50, 25]
+  batch: 8

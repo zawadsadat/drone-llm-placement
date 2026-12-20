@@ -1,0 +1,7 @@
+# Scenario "none": no base station: no cell has a link.
+extends: ../default.yaml
+scenario: none
+env:
+  bandwidth:
+    path_loss:
+      base_stations: []

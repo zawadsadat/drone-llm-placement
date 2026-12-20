@@ -1,0 +1,27 @@
+# outputs of the scripts
+results/
+# the dataset is downloaded by scripts/data_download.py and is not part of the repository
+data/bfd_uav2k/
+*.zip
+*.tar
+*.tar.gz
+# detector and model weights
+*.pt
+*.pth
+*.onnx
+*.safetensors
+runs/
+# secrets and local settings
+.env
+*.env
+# Python and editors
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+# job logs
+*.out
+*.err
+logs/

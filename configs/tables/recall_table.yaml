@@ -1,0 +1,131 @@
+# Planner's recall model: backend recall per compression level and bin of the calibrated onboard probability.
+# Written by scripts/fit_tables.py from the validation positives of the score file; do not edit by hand.
+split: val
+n_images: 200
+n_positive: 164
+bins:
+  variable: calibrated P(defect | onboard score), configs/tables/onboard_calibration.yaml
+  edges:
+  - 0.1
+  - 0.5
+  names:
+  - p < 0.1
+  - 0.1 <= p <= 0.5
+  - p > 0.5
+  n_positive_per_bin:
+  - 13
+  - 30
+  - 121
+prior_strength: 10.0
+formula: conditional = (hits_in_bin + prior_strength * marginal) / (n_in_bin + prior_strength)
+levels:
+  original:
+    marginal: 0.9512195121951219
+    hits: 156
+    n: 164
+    mean_size_mb: 3.5891783349999997
+    conditional:
+    - 0.8918345705196182
+    - 0.9378048780487805
+    - 0.9657419474958109
+    cells:
+    - n: 13
+      hits: 11
+      raw: 0.8461538461538461
+      shrunk: 0.8918345705196182
+    - n: 30
+      hits: 28
+      raw: 0.9333333333333333
+      shrunk: 0.9378048780487805
+    - n: 121
+      hits: 117
+      raw: 0.9669421487603306
+      shrunk: 0.9657419474958109
+  near_lossless:
+    marginal: 0.9573170731707317
+    hits: 157
+    n: 164
+    mean_size_mb: 1.107654015
+    conditional:
+    - 0.8944856839872746
+    - 0.9393292682926828
+    - 0.9738409979519643
+    cells:
+    - n: 13
+      hits: 11
+      raw: 0.8461538461538461
+      shrunk: 0.8944856839872746
+    - n: 30
+      hits: 28
+      raw: 0.9333333333333333
+      shrunk: 0.9393292682926828
+    - n: 121
+      hits: 118
+      raw: 0.9752066115702479
+      shrunk: 0.9738409979519643
+  knee:
+    marginal: 0.9390243902439024
+    hits: 154
+    n: 164
+    mean_size_mb: 0.295441325
+    conditional:
+    - 0.8865323435843054
+    - 0.8847560975609756
+    - 0.9648110221560231
+    cells:
+    - n: 13
+      hits: 11
+      raw: 0.8461538461538461
+      shrunk: 0.8865323435843054
+    - n: 30
+      hits: 26
+      raw: 0.8666666666666667
+      shrunk: 0.8847560975609756
+    - n: 121
+      hits: 117
+      raw: 0.9669421487603306
+      shrunk: 0.9648110221560231
+  lossy:
+    marginal: 0.8963414634146342
+    hits: 147
+    n: 164
+    mean_size_mb: 0.08501486
+    conditional:
+    - 0.8244962884411452
+    - 0.8240853658536584
+    - 0.9310184323217279
+    cells:
+    - n: 13
+      hits: 10
+      raw: 0.7692307692307693
+      shrunk: 0.8244962884411452
+    - n: 30
+      hits: 24
+      raw: 0.8
+      shrunk: 0.8240853658536584
+    - n: 121
+      hits: 113
+      raw: 0.9338842975206612
+      shrunk: 0.9310184323217279
+  minimal:
+    marginal: 0.47560975609756095
+    hits: 78
+    n: 164
+    mean_size_mb: 0.02173343
+    conditional:
+    - 0.3806998939554613
+    - 0.4439024390243903
+    - 0.5019549432135543
+    cells:
+    - n: 13
+      hits: 4
+      raw: 0.3076923076923077
+      shrunk: 0.3806998939554613
+    - n: 30
+      hits: 13
+      raw: 0.43333333333333335
+      shrunk: 0.4439024390243903
+    - n: 121
+      hits: 61
+      raw: 0.5041322314049587
+      shrunk: 0.5019549432135543

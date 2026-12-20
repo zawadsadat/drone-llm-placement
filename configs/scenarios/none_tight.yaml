@@ -1,0 +1,9 @@
+# Scenario "none_tight": no link and a small buffer.
+extends: ../default.yaml
+scenario: none_tight
+storage:
+  capacity_mb: 2.1
+env:
+  bandwidth:
+    path_loss:
+      base_stations: []
